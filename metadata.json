@@ -1,0 +1,6 @@
+{
+  "name": "Food Delivery Microservices System",
+  "description": "An interactive microservices blueprint and observability simulation sandbox featuring Spring Boot, React, Prometheus, Grafana, Loki, and Jaeger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
